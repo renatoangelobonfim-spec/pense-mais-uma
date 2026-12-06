@@ -1,5 +1,5 @@
 const faixa = document.getElementById('curso-em-audio');
-const chave = 'pmu-audio-tarifa-zero-v1';
+const chave = `pmu-audio-${faixa.dataset.curso}-v1`;
 let ultimoTrecho = -1;
 
 function guardarPosicao() {
@@ -38,9 +38,9 @@ window.addEventListener('pagehide', guardarPosicao);
 faixa.addEventListener('play', () => {
   if ('mediaSession' in navigator && 'MediaMetadata' in window) {
     navigator.mediaSession.metadata = new MediaMetadata({
-      title: 'Ônibus de graça: quem paga a passagem?',
+      title: document.querySelector('meta[property="og:title"]').content,
       artist: 'Pense Mais Uma',
-      artwork: [{src:'../../assets/compartilhar/tarifa-zero.jpg',type:'image/jpeg'}]
+      artwork: [{src:document.querySelector('meta[property="og:image"]').content,type:'image/jpeg'}]
     });
   }
 });
