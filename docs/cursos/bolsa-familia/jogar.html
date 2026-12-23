@@ -304,6 +304,11 @@ const sources = [
   "Agência Brasil · cadastros de pessoas sozinhas (2023)",
   "Segundo o MDS, os cadastros de famílias de uma pessoa só cresceram 224% entre dezembro de 2019 e dezembro de 2022, o que levou a uma revisão de cerca de 5 milhões de beneficiários.",
   "https://agenciabrasil.ebc.com.br/economia/noticia/2023-02/governo-revisara-dados-de-beneficiarios-que-declaram-morar-sozinhos"
+ ],
+ [
+  "Agência Gov · Folha de dezembro de 2026",
+  "Informa alcance (19,02 milhões de famílias e 48,8 milhões de pessoas), transferência total (R$ 14,8 bilhões) e valor médio (R$ 782,99) da folha de dezembro.",
+  "https://agenciagov.ebc.com.br/noticias/202612/bolsa-familia-chega-a-19-02-milhoes-de-familias-em-dezembro"
  ]
 ];
 const claims = {
@@ -507,17 +512,17 @@ const claims = {
   ]
  ],
  "A33": [
-  "Um decreto de setembro de 2026 reajustou os valores em cerca de 15%, a partir da folha de outubro: o mínimo por família passou de R$ 600 para R$ 691 e o valor por pessoa de R$ 142 para R$ 164. Na folha de novembro, o MDS divulgou benefício médio de R$ 783,63 por família.",
+  "Um decreto de setembro de 2026 reajustou os valores em cerca de 15%, a partir da folha de outubro: o mínimo por família passou de R$ 600 para R$ 691 e o valor por pessoa de R$ 142 para R$ 164. Na folha de dezembro, o benefício médio foi de R$ 782,99 por família.",
   [
    31,
    32,
-   27
+   36
   ]
  ],
  "A34": [
-  "Mais de 19,07 milhões de famílias · mais de R$ 14,88 bilhões na folha de novembro (por mês).",
+  "19,02 milhões de famílias · R$ 14,8 bilhões na folha de dezembro (por mês).",
   [
-   27
+   36
   ]
  ],
  "A35": [
@@ -716,7 +721,7 @@ const stops = [
   {
     "year": "2026",
     "title": "O retrato mais recente",
-    "subtitle": "Novembro de 2026",
+    "subtitle": "Dezembro de 2026",
     "rule": "A33",
     "stats": "A34",
     "studies": [
@@ -823,7 +828,7 @@ function render(focus = true) {
     ? 'Depois da abertura · Brasil' : 'Linha do tempo';
   let content;
   if (phase === 'cover') {
-    content = `<span class="seal">Dados atualizados em novembro de 2026</span>
+    content = `<span class="seal">Dados atualizados em dezembro de 2026</span>
       <h1 id="page-title" tabindex="-1">Bolsa Família <em>Tira da pobreza ou acomoda?</em></h1>
       ${scene()}
       <p>O que muda na renda, na escola e no trabalho de quem recebe? A viagem começa no México, passa por Chile, Argentina e Finlândia e chega ao Brasil.</p>

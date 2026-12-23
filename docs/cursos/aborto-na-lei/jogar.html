@@ -129,6 +129,7 @@ const FONTES={
  pol_pills:{s:"Evangelical Focus, via WEA",t:"Evangelical Focus (2022): grupos pró-vida alertam que 'o maior problema agora são os abortos ilegais com pílulas'; o texto cita dados do Ministério da Saúde polonês: 107 abortos legais em 2021",u:"https://children.worldea.org/?p=1921"},
  pol_fidh:{s:"FIDH, 2025",t:"FIDH, federação de direitos humanos (jun/2025): entre as decisões de 2020 e 2023, seis mulheres morreram por causa das restrições de acesso ao aborto na Polônia",u:"https://www.fidh.org/es/region/europa-y-asia-central/polonia/el-derecho-al-aborto-gran-ausente-en-las-elecciones-presidenciales"},
  pol_ewtn:{s:"EWTN News, 2026",t:"EWTN News (out/2026): o Parlamento polonês aprovou em 20/out/2026 dois projetos para flexibilizar a lei, que devem enfrentar veto do presidente Karol Nawrocki; um projeto parecido tinha caído por 218 a 215 em 2024; o segundo passou por 233 a 203",u:"https://www.ewtnnews.com/world/polish-lawmakers-vote-to-ease-abortion-law-as-presidential-veto-looms"},
+ pol_veto:{s:"Notes from Poland, 30/nov/2026",t:"Notes from Poland (30/nov/2026): o presidente Karol Nawrocki veta os dois projetos que flexibilizavam a lei do aborto; o governo diz que vai buscar outro caminho",u:"https://notesfrompoland.com/2026/11/30/president-vetoes-bills-seeking-to-liberalise-polands-strict-abortion-laws/"},
  pol_bs:{s:"Brussels Signal, 2026",t:"Brussels Signal (out/2026): o Parlamento votou permitir o aborto em casos de defeitos graves no feto e descriminalizar em parte quem ajuda mulheres a abortar; Nawrocki fez campanha em 2025 defendendo a vida desde a concepção",u:"https://brusselssignal.eu/2026/10/tusk-puts-polish-president-nawrocki-on-the-spot-over-liberalising-abortion/"},
  pol_aj:{s:"Al Jazeera, 2026",t:"Al Jazeera (out/2026): hospitais poloneses fizeram 573 abortos no primeiro semestre de 2026, contra 452 em todo o ano de 2022, segundo o Fundo Nacional de Saúde",u:"https://aljazeera.com/news/2026/10/23/thousands-protest-across-poland-for-access-to-free-and-legal-abortions"},
  pol_poll:{s:"Notes from Poland, 2026",t:"Notes from Poland (out/2026): pesquisa para o jornal Rzeczpospolita mostra que quase 7 em cada 10 poloneses querem liberalizar a lei do aborto",u:"https://notesfrompoland.com/2026/10/26/two-thirds-of-poles-support-liberalising-abortion-law-finds-new-poll/"},
@@ -229,8 +230,8 @@ const EV=[
   x:"No último dia no STF, Barroso vota com Rosa Weber; o placar fica 2 a 0, e Gilmar Mendes suspende de novo o julgamento. [[mig_bar]] [[cef442]]",
   pro:"Quem apoiou: Barroso disse que ninguém é a favor do aborto em si, e que a questão é se a mulher deve ser presa. [[stf_rw]]",
   con:"Quem criticou: só o Congresso pode mudar a lei do aborto, e o julgamento deveria ter os 11 ministros. [[mig_cn]]"},
- {y:2026,l:"m",c:"POL",k:"Parlamento",t:"A Polônia tenta voltar atrás",
-  x:"Em 20 de outubro de 2026, a Câmara aprova dois projetos: um volta a permitir o aborto por defeitos graves no feto, o outro descriminaliza em parte quem ajuda a mulher a abortar. [[pol_ewtn]] [[pol_bs]] O Senado aprova os dois em 6 de novembro. [[oko]] O presidente Karol Nawrocki, que fez campanha defendendo a vida desde a concepção, pode vetar; até 24 de novembro, o curso não encontrou decisão dele. [[pol_bs]] Quase 7 em cada 10 poloneses querem uma lei mais liberal. [[pol_poll]]",
+ {y:2026,l:"m",c:"POL",k:"Parlamento",t:"A Polônia tenta voltar atrás, e o presidente veta",
+  x:"Em 20 de outubro de 2026, a Câmara aprova dois projetos: um volta a permitir o aborto por defeitos graves no feto, o outro descriminaliza em parte quem ajuda a mulher a abortar. [[pol_ewtn]] [[pol_bs]] O Senado aprova os dois em 6 de novembro. [[oko]] Em 30 de novembro, o presidente Karol Nawrocki, que fez campanha defendendo a vida desde a concepção, vetou os dois projetos, e continua valendo a regra imposta pela decisão do Tribunal Constitucional de 2020. [[pol_veto]] [[pol_bs]] Quase 7 em cada 10 poloneses querem uma lei mais liberal. [[pol_poll]]",
   ad:[["Abortos em hospitais (Fundo Nacional de Saúde)","452 em 2022","573 só no 1º semestre de 2026",["pol_aj"]]],
   mud:"Esta série é do Fundo Nacional de Saúde; a de 2020–21 é do Ministério da Saúde, e outros veículos trazem números diferentes. [[pol93]] As séries não se comparam entre si."}
 ];
@@ -245,7 +246,7 @@ const VOTO=[
   con:"Uns dizem que a lei já vai longe demais, sem prazo máximo [[cnn_pl]] [[pl_autor]]; outros, que ela não evita cerca de 500 mil abortos por ano. [[pna]]",
   onde:"Brasil, desde 1940 (anencefalia desde 2012). [[cp]] [[stf54]]"},
  {t:"Ampliar as exceções",s:"por exemplo, defeitos graves no feto",
-  pro:"Na Polônia, o Parlamento aprovou voltar a permitir nesses casos, com apoio da maioria da população. [[oko]] [[pol_poll]] No Brasil, 15% querem ampliar os casos permitidos (Datafolha, 2024). [[df24]]",
+  pro:"Na Polônia, o Parlamento aprovou voltar a permitir nesses casos, com apoio da maioria da população, mas o presidente vetou. [[oko]] [[pol_poll]] [[pol_veto]] No Brasil, 15% querem ampliar os casos permitidos (Datafolha, 2024). [[df24]]",
   con:"Críticos, como o presidente polonês Karol Nawrocki, dizem que permitir o aborto por doenças como a síndrome de Down seria eugenia. [[lpj]]",
   onde:"Polônia até 2020; Colômbia, após 24 semanas. [[pol_n]] [[col_elp]]"},
  {t:"Descriminalizar até 12 semanas",s:"o caminho da ADPF 442",
@@ -283,7 +284,7 @@ function intro(){app.innerHTML=`<div class="top"><span>PENSE MAIS UMA · MUNDO �
  <div class="how"><b>Como funciona</b><br>Não tem pergunta nem ponto. Você destrava os 18 momentos, um por vez, e pode voltar a qualquer um tocando na linha. Em cada momento: o que mudou, os números de antes e depois e os dois lados, com fonte em cada dado (toque em 🔎). Antes e depois mostra o que mudou, não prova o que causou. No fim, o mapa de hoje, o debate e o seu voto.</div>
  <div class="how" style="font-size:13px;color:var(--mut)">O mapa é simplificado: cada país tem detalhes que o cartão explica. El Salvador não tinha exceção escrita na lei até 1973, e a Irlanda só permitia em risco de vida de 2014 a 2018. Este curso trata de leis e números, sem imagens nem relatos de casos.</div>
  <button class="btn solid" id="go" style="margin-top:16px;width:100%">${S.max>0?"CONTINUAR DE "+EV[S.cur].y:"COMEÇAR EM 1940"}</button>
- <p style="text-align:center;font:600 11px 'IBM Plex Mono';color:var(--mut)">DADOS ATUALIZADOS EM NOVEMBRO DE 2026</p>`;
+ <p style="text-align:center;font:600 11px 'IBM Plex Mono';color:var(--mut)">DADOS ATUALIZADOS EM DEZEMBRO DE 2026</p>`;
  document.getElementById("go").onclick=()=>{S.scr="tl";save();render()}}
 function play(){const i=S.cur,e=EV[i],P=PAISES[e.c],last=i===N-1;
  app.innerHTML=`<div class="top"><span>1940 → 2026</span><span>${S.max+1}/${N} DESTRAVADOS</span></div>
